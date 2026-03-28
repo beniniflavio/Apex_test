@@ -1,0 +1,33 @@
+# credenciais - NUNCA sobe pro git
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ambiente virtual
+.venv/
+venv/
+env/
+
+# relatórios gerados pelo pytest-html
+reports/
+
+# playwright
+test-results/
+playwright-report/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# sistema
+.DS_Store
+Thumbs.db
